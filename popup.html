@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h2>WebDriverIO Recorder</h2>
+        <div class="status-indicator" id="status-indicator">
+          <span class="status-dot" id="status-dot"></span>
+          <span id="status-text">Not Recording</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="start-recording" class="btn btn-start">
+          Start Recording
+        </button>
+        <button id="stop-recording" class="btn btn-stop" disabled>
+          Stop Recording
+        </button>
+        <button id="clear-all" class="btn btn-clear">Clear All</button>
+      </div>
+
+      <div class="current-site" id="current-site"></div>
+
+      <div class="recorded-actions" id="recorded-actions">
+        <h3>Recorded Actions (<span id="action-count">0</span>)</h3>
+        <div class="actions-list" id="actions-list"></div>
+      </div>
+
+      <div class="export-section" id="export-section">
+        <button id="export-selectors" class="btn btn-export">
+          Export Selectors
+        </button>
+        <button id="export-ai-prompt" class="btn btn-export">
+          Export to AI
+        </button>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
